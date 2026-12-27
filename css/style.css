@@ -495,12 +495,11 @@ ul {
 .pricing-card {
   position: relative;
   display: flex;
-  flex-direction: column;
+flex-direction: column;
 }
-
 .pricing-card.featured {
-  border: 2px solid var(--color-primary);
-  box-shadow: var(--shadow-md);
+border: 2px solid var(--color-primary);
+box-shadow: var(--shadow-md);
 }
 .popular-tag {
 position: absolute;
@@ -837,7 +836,7 @@ justify-content: flex-end;
 gap: 0.75rem;
 }
 /* ==========================================================================
-10. CONTACT PAGE & MAP
+10. CONTACT PAGE
 ========================================================================== */
 .contact-layout {
 display: grid;
@@ -956,15 +955,6 @@ font-size: 0.85rem;
 font-weight: 600;
 color: var(--color-primary);
 flex-shrink: 0;
-}
-.map-wrapper {
-border-radius: var(--radius-lg);
-overflow: hidden;
-border: 1px solid var(--color-border);
-box-shadow: var(--shadow-md);
-}
-.map-wrapper iframe {
-display: block;
 }
 /* ==========================================================================
 11. FOOTER
