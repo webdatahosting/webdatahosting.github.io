@@ -1,20 +1,63 @@
 /* ==========================================================================
    WEB DATA HOSTING - MAIN JAVASCRIPT
-   Modular scripts for navigation, template filtering, preview modal,
-   InstaPay handle copying, contact form, and USD/EGP currency toggle.
+   Central config loader, mobile navigation, dynamic footer year,
+   template filtering, InstaPay handle copy, contact form, and USD/EGP toggle.
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
+  initSiteConfig();
   initMobileNav();
   initDynamicYear();
   initTemplateFilters();
-  initPreviewModal();
   initCopyHandle();
   initContactForm();
   initCurrencySwitcher();
 });
 
-/* === 1. MOBILE NAVIGATION TOGGLE === */
+/* === 1. CENTRAL CONFIG & SECURE LINK INJECTOR === */
+function initSiteConfig() {
+  if (typeof SITE_CONFIG === "undefined") return;
+
+  const fullEmail = `${SITE_CONFIG.emailUser}@${SITE_CONFIG.emailDomain}`;
+  const whatsappUrl = `https://wa.me{SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(SITE_CONFIG.whatsappDefaultMsg)}`;
+
+  const linkMap = {
+    email: { href: `mailto:${fullEmail}`, text: fullEmail, external: false },
+    whatsapp: { href: whatsappUrl, text: "@webdatahosting", external: true },
+    vk: { href: SITE_CONFIG.vkUrl, text: `VK: ${SITE_CONFIG.vkHandle}`, external: true },
+    instagram: { href: SITE_CONFIG.instagramUrl, text: `Instagram: ${SITE_CONFIG.instagramHandle}`, external: true }
+  };
+
+  document.querySelectorAll("[data-link]").forEach((el) => {
+    const key = el.dataset.link;
+    const item = linkMap[key];
+    if (!item) return;
+
+    el.href = item.href;
+    if (!el.textContent.trim()) {
+      el.textContent = item.text;
+    }
+    if (item.external) {
+      el.target = "_blank";
+      el.rel = "noopener noreferrer";
+    }
+  });
+
+  document.querySelectorAll('[data-text="instapay"]').forEach((el) => {
+    el.textContent = SITE_CONFIG.instapayHandle;
+  });
+
+  document.querySelectorAll('[data-copy-config="instapay"]').forEach((btn) => {
+    btn.dataset.copy = SITE_CONFIG.instapayHandle;
+  });
+
+  const mapFrame = document.querySelector('[data-map="location"]');
+  if (mapFrame && SITE_CONFIG.googleMapEmbedUrl) {
+    mapFrame.src = SITE_CONFIG.googleMapEmbedUrl;
+  }
+}
+
+/* === 2. MOBILE NAVIGATION TOGGLE === */
 function initMobileNav() {
   const toggleBtn = document.querySelector(".mobile-nav-toggle");
   const nav = document.querySelector(".main-nav");
@@ -26,7 +69,7 @@ function initMobileNav() {
   });
 }
 
-/* === 2. AUTO-UPDATE FOOTER YEAR === */
+/* === 3. AUTO-UPDATE FOOTER YEAR === */
 function initDynamicYear() {
   const yearEl = document.getElementById("current-year");
   if (yearEl) {
@@ -34,7 +77,7 @@ function initDynamicYear() {
   }
 }
 
-/* === 3. TEMPLATES CATEGORY FILTER === */
+/* === 4. TEMPLATES CATEGORY FILTER === */
 function initTemplateFilters() {
   const filterBtns = document.querySelectorAll(".filter-btn");
   const cards = document.querySelectorAll(".template-card");
@@ -51,56 +94,6 @@ function initTemplateFilters() {
         card.classList.toggle("hidden", !matches);
       });
     });
-  });
-}
-
-/* === 4. TEMPLATE LIVE PREVIEW MODAL === */
-function initPreviewModal() {
-  const modal = document.getElementById("preview-modal");
-  const triggers = document.querySelectorAll(".preview-trigger");
-  if (!modal || !triggers.length) return;
-
-  const titleEl = document.getElementById("modal-title");
-  const categoryEl = document.getElementById("modal-category");
-  const descEl = document.getElementById("modal-desc");
-  const paletteEl = document.getElementById("modal-palette");
-  const visualStage = document.getElementById("modal-visual");
-  const selectLink = document.getElementById("modal-select-link");
-  const closeBtns = [
-    document.getElementById("modal-close-btn"),
-    document.getElementById("modal-cancel-btn")
-  ];
-
-  triggers.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const card = btn.closest(".template-card");
-      const previewClone = card.querySelector(".template-preview").cloneNode(true);
-
-      titleEl.textContent = btn.dataset.title;
-      categoryEl.textContent = btn.dataset.category;
-      descEl.textContent = btn.dataset.desc;
-      paletteEl.textContent = btn.dataset.palette;
-      selectLink.href = `contact.html?template=${encodeURIComponent(btn.dataset.title)}`;
-
-      visualStage.innerHTML = "";
-      visualStage.appendChild(previewClone);
-
-      modal.classList.add("open");
-      modal.setAttribute("aria-hidden", "false");
-    });
-  });
-
-  const closeModal = () => {
-    modal.classList.remove("open");
-    modal.setAttribute("aria-hidden", "true");
-  };
-
-  closeBtns.forEach((btn) => btn && btn.addEventListener("click", closeModal));
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) closeModal();
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
   });
 }
 
@@ -162,12 +155,16 @@ function initContactForm() {
       return;
     }
 
+    const targetEmail = typeof SITE_CONFIG !== "undefined"
+      ? `${SITE_CONFIG.emailUser}@${SITE_CONFIG.emailDomain}`
+      : "webdatahosting@mail.ru";
+
     const subject = encodeURIComponent(`[Web Data Hosting] ${service} - ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nService: ${service}\n\nMessage:\n${message}`);
-    window.location.href = `mailto:webdatahosting@mail.ru?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
 
     feedback.className = "form-feedback success";
-    feedback.textContent = "Your email client has been opened to send your inquiry to webdatahosting@mail.ru.";
+    feedback.textContent = `Your email client has been opened to send your inquiry to ${targetEmail}.`;
     form.reset();
   });
 }
