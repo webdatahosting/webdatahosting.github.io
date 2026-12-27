@@ -18,14 +18,14 @@ document.addEventListener("DOMContentLoaded", () => {
 function initSiteConfig() {
   if (typeof SITE_CONFIG === "undefined") return;
 
-  const fullEmail = `${SITE_CONFIG.emailUser}@${SITE_CONFIG.emailDomain}`;
+  const fullEmail = SITE_CONFIG.emailUser + "@" + SITE_CONFIG.emailDomain;
   const whatsappUrl = "https://wa.me" + "/" + SITE_CONFIG.whatsappNumber + "?text=" + encodeURIComponent(SITE_CONFIG.whatsappDefaultMsg);
 
   const linkMap = {
-    email: { href: `mailto:${fullEmail}`, text: fullEmail, external: false },
+    email: { href: "mailto:" + fullEmail, text: fullEmail, external: false },
     whatsapp: { href: whatsappUrl, text: "@webdatahosting", external: true },
-    vk: { href: SITE_CONFIG.vkUrl, text: `VK: ${SITE_CONFIG.vkHandle}`, external: true },
-    instagram: { href: SITE_CONFIG.instagramUrl, text: `Instagram: ${SITE_CONFIG.instagramHandle}`, external: true }
+    vk: { href: SITE_CONFIG.vkUrl, text: "VK: " + SITE_CONFIG.vkHandle, external: true },
+    instagram: { href: SITE_CONFIG.instagramUrl, text: "Instagram: " + SITE_CONFIG.instagramHandle, external: true }
   };
 
   document.querySelectorAll("[data-link]").forEach((el) => {
