@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Theme Preview: NileView Real Estate | Web Data Hosting</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --emerald: #064e3b;
+      --accent: #10b981;
+      --ink: #0f172a;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+
+    .preview-bar {
+      position: sticky; top: 0; z-index: 50;
+      background: #2563eb; color: #fff;
+      padding: 0.65rem 1.25rem;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+    .preview-bar a { color: #fff; text-decoration: none; font-weight: 600; }
+    .bar-cta { background: #fff; color: #0f172a !important; padding: 0.4rem 0.9rem; border-radius: 6px; }
+
+    .hero-band { background: var(--emerald); color: #fff; padding: 4rem 1.25rem; }
+    .wrap { max-width: 1100px; margin: 0 auto; }
+    .nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3rem; }
+    .logo { font-weight: 800; font-size: 1.35rem; }
+    .hero-band h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 0.75rem; }
+    .hero-band p { color: #a7f3d0; max-width: 600px; margin-bottom: 2rem; }
+
+    .search-mock {
+      background: #fff; color: var(--ink);
+      border-radius: 12px; padding: 1rem;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.75rem;
+      align-items: center;
+    }
+    .search-field { background: #f1f5f9; padding: 0.65rem 0.9rem; border-radius: 8px; font-size: 0.9rem; color: var(--muted); }
+    .search-btn { background: var(--accent); color: #052e16; font-weight: 700; text-align: center; padding: 0.7rem; border-radius: 8px; text-decoration: none; }
+
+    .listings { padding: 3.5rem 1.25rem 5rem; }
+    .listings h2 { margin-bottom: 1.5rem; font-size: 1.5rem; }
+    .prop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.75rem; }
+    .prop-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+    .prop-img { height: 175px; background: linear-gradient(135deg, #065f46, #10b981); color: #fff; padding: 1rem; display: flex; align-items: flex-end; font-weight: 700; }
+    .prop-body { padding: 1.35rem; }
+    .prop-price { color: var(--emerald); font-weight: 800; font-size: 1.25rem; margin-bottom: 0.25rem; }
+    .prop-specs { color: var(--muted); font-size: 0.88rem; margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid #f1f5f9; }
+  </style>
+</head>
+<body>
+
+  <div class="preview-bar">
+    <a href="templates.html">&larr; Back to All Templates</a>
+    <span>Theme Preview: <strong>NileView Real Estate</strong></span>
+    <a href="contact.html?template=NileView+Real+Estate" class="bar-cta">Order This Website</a>
+  </div>
+
+  <section class="hero-band">
+    <div class="wrap">
+      <header class="nav">
+        <div class="logo">NileView Properties</div>
+        <span style="color:#a7f3d0;font-size:0.9rem;">Maadi &bull; New Cairo &bull; Sheikh Zayed</span>
+      </header>
+
+      <h1>Find Your Next Home or Commercial Space.</h1>
+      <p>Sample real estate brokerage theme with property filters, pricing breakdowns, and direct WhatsApp agent inquiries.</p>
+
+      <div class="search-mock">
+        <div class="search-field">Location: Degla, Maadi</div>
+        <div class="search-field">Type: Apartment / Villa</div>
+        <div class="search-field">Bedrooms: 3+ Beds</div>
+        <a href="contact.html?template=NileView+Real+Estate" class="search-btn">Get This Theme</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="listings">
+    <div class="wrap">
+      <h2>Featured Properties</h2>
+      <div class="prop-grid">
+        <article class="prop-card">
+          <div class="prop-img">Degla, Maadi</div>
+          <div class="prop-body">
+            <div class="prop-price">EGP 8,500,000</div>
+            <h3>Garden Duplex with Private Terrace</h3>
+            <div class="prop-specs">240 sqm &bull; 3 Bedrooms &bull; 3 Bathrooms</div>
+          </div>
+        </article>
+        <article class="prop-card">
+          <div class="prop-img">Sarayat El Maadi</div>
+          <div class="prop-body">
+            <div class="prop-price">EGP 14,200,000</div>
+            <h3>Modern Penthouse Overlooking Greenery</h3>
+            <div class="prop-specs">310 sqm &bull; 4 Bedrooms &bull; 4 Bathrooms</div>
+          </div>
+        </article>
+        <article class="prop-card">
+          <div class="prop-img">Fifth Settlement</div>
+          <div class="prop-body">
+            <div class="prop-price">EGP 11,900,000</div>
+            <h3>Corner Townhouse in Gated Compound</h3>
+            <div class="prop-specs">275 sqm &bull; 4 Bedrooms &bull; Private Garden</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
