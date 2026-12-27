@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Theme Preview: Saffron &amp; Roast Bistro | Web Data Hosting</title>
+  <style>
+    :root {
+      --bg: #1c1917;
+      --card: #292524;
+      --gold: #f59e0b;
+      --cream: #fef3c7;
+      --muted: #a8a29e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: #fafaf9; line-height: 1.6; }
+
+    .preview-bar {
+      position: sticky; top: 0; z-index: 50;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #2563eb; color: #fff;
+      padding: 0.65rem 1.25rem;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+    .preview-bar a { color: #fff; text-decoration: none; font-weight: 600; }
+    .bar-cta { background: #fff; color: #0f172a !important; padding: 0.4rem 0.9rem; border-radius: 6px; }
+
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 1.25rem; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 1.75rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .brand { font-size: 1.4rem; color: var(--gold); letter-spacing: 0.05em; }
+    .reserve-pill { border: 1px solid var(--gold); color: var(--gold); padding: 0.45rem 1rem; border-radius: 4px; text-decoration: none; font-family: sans-serif; font-size: 0.85rem; }
+
+    .hero { text-align: center; padding: 4.5rem 0; }
+    .hero span { font-family: sans-serif; text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.78rem; color: var(--gold); }
+    .hero h1 { font-size: clamp(2.1rem, 4.5vw, 3.3rem); margin: 0.75rem 0 1rem; font-weight: 400; }
+    .hero p { color: var(--muted); max-width: 580px; margin: 0 auto 2rem; font-family: sans-serif; }
+    .gold-btn { display: inline-block; background: var(--gold); color: #1c1917; font-family: sans-serif; font-weight: 700; padding: 0.85rem 1.75rem; border-radius: 6px; text-decoration: none; }
+
+    .menu-box { background: var(--card); border: 1px solid rgba(245, 158, 11, 0.25); border-radius: 12px; padding: 2.25rem; margin-bottom: 5rem; }
+    .menu-box h2 { text-align: center; color: var(--cream); margin-bottom: 1.75rem; font-weight: 400; font-size: 1.8rem; }
+    .menu-item { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0; border-bottom: 1px dashed rgba(255,255,255,0.12); }
+    .menu-item:last-child { border-bottom: none; }
+    .menu-item h3 { font-size: 1.1rem; color: #fff; font-weight: 400; }
+    .menu-item p { font-family: sans-serif; font-size: 0.88rem; color: var(--muted); }
+    .menu-price { font-family: sans-serif; font-weight: 700; color: var(--gold); white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+  <div class="preview-bar">
+    <a href="templates.html">&larr; Back to All Templates</a>
+    <span>Theme Preview: <strong>Saffron &amp; Roast Bistro</strong></span>
+    <a href="contact.html?template=Saffron+Roast+Bistro" class="bar-cta">Order This Website</a>
+  </div>
+
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">Saffron &amp; Roast</div>
+      <a href="contact.html?template=Saffron+Roast+Bistro" class="reserve-pill">Book a Table</a>
+    </header>
+
+    <section class="hero">
+      <span>Artisanal Dining &amp; Specialty Coffee</span>
+      <h1>Wood-Fired Flavors in the Heart of Maadi</h1>
+      <p>Sample hospitality theme featuring digital menus, daily specials, location maps, and instant WhatsApp table reservations.</p>
+      <a href="contact.html?template=Saffron+Roast+Bistro" class="gold-btn">Customize This Restaurant Site</a>
+    </section>
+
+    <section class="menu-box">
+      <h2>Signature Evening Menu</h2>
+      <div class="menu-item">
+        <div>
+          <h3>Slow-Braised Lamb Shank</h3>
+          <p>Saffron risotto, roasted baby carrots, and pomegranate glaze</p>
+        </div>
+        <span class="menu-price">EGP 460</span>
+      </div>
+      <div class="menu-item">
+        <div>
+          <h3>Chargrilled Sea Bass</h3>
+          <p>Lemon herb butter, charred fennel, and garlic baby potatoes</p>
+        </div>
+        <span class="menu-price">EGP 420</span>
+      </div>
+      <div class="menu-item">
+        <div>
+          <h3>Cardamom &amp; Pistachio Espresso Tart</h3>
+          <p>Dark chocolate ganache with house-roasted specialty espresso</p>
+        </div>
+        <span class="menu-price">EGP 165</span>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
