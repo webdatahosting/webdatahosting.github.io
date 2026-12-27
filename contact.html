@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,18 +22,21 @@
         <span>Web Data <strong>Hosting</strong></span>
       </a>
 
-      <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-controls">
+        <button type="button" id="lang-toggle" class="control-pill" aria-label="Switch language">العربية</button>
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
 
       <nav class="main-nav">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="templates.html">Templates</a></li>
-          <li><a href="contact.html" class="active">Contact</a></li>
-          <li><a href="contact.html" class="btn btn-sm btn-primary">Get Started</a></li>
+          <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+          <li><a href="templates.html" data-i18n="nav_templates">Templates</a></li>
+          <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact</a></li>
+          <li><a href="contact.html" class="btn btn-sm btn-primary" data-i18n="nav_cta">Get Started</a></li>
         </ul>
       </nav>
     </div>
@@ -43,9 +46,9 @@
     <!-- === PAGE HEADER === -->
     <section class="page-hero">
       <div class="container">
-        <span class="badge-pill">Get In Touch</span>
-        <h1>Contact Web Data Hosting</h1>
-        <p>Have a question about hosting plans, custom websites, or InstaPay billing? Reach out through any channel below.</p>
+        <span class="badge-pill" data-i18n="cnt_badge">Get In Touch</span>
+        <h1 data-i18n="cnt_title">Contact Web Data Hosting</h1>
+        <p data-i18n="cnt_sub">Have a question about hosting plans, custom websites, or InstaPay billing? Reach out through any channel below.</p>
       </div>
     </section>
 
@@ -55,44 +58,44 @@
 
         <!-- Left Column: Inquiry Form -->
         <div class="card form-card">
-          <h2>Send Us a Message</h2>
-          <p class="form-sub">Fill out the form and we will reply within a few hours.</p>
+          <h2 data-i18n="form_heading">Send Us a Message</h2>
+          <p class="form-sub" data-i18n="form_sub">Fill out the form and we will reply within a few hours.</p>
 
           <form id="contact-form" novalidate>
             <div class="form-group">
-              <label for="full-name">Full Name</label>
+              <label for="full-name" data-i18n="lbl_name">Full Name</label>
               <input type="text" id="full-name" name="name" placeholder="e.g. Ahmed Hassan" required>
             </div>
 
             <div class="form-group">
-              <label for="email">Email Address</label>
+              <label for="email" data-i18n="lbl_email">Email Address</label>
               <input type="email" id="email" name="email" placeholder="you@example.com" required>
             </div>
 
             <div class="form-group">
-              <label for="service">Service Needed</label>
+              <label for="service" data-i18n="lbl_service">Service Needed</label>
               <select id="service" name="service">
-                <option value="Custom Website + Hosting">Custom Website + Hosting Package</option>
-                <option value="Web Hosting Only">Web Hosting Only</option>
-                <option value="Template Customization">Template Customization</option>
-                <option value="Technical Support / Billing">Technical Support / Billing</option>
+                <option value="Custom Website + Hosting" data-i18n="opt_pkg">Custom Website + Hosting Package</option>
+                <option value="Web Hosting Only" data-i18n="opt_host">Web Hosting Only</option>
+                <option value="Template Customization" data-i18n="opt_tpl">Template Customization</option>
+                <option value="Technical Support / Billing" data-i18n="opt_sup">Technical Support / Billing</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label for="message">Project Details or Question</label>
+              <label for="message" data-i18n="lbl_msg">Project Details or Question</label>
               <textarea id="message" name="message" rows="5" placeholder="Tell us about your website goals, preferred template, or hosting requirements..." required></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+            <button type="submit" class="btn btn-primary btn-block" data-i18n="btn_submit">Send Inquiry</button>
             <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
           </form>
         </div>
 
         <!-- Right Column: Direct Contact & Payment Channels -->
         <div class="channels-column">
-          <h2>Direct Channels &amp; Payment</h2>
-          <p class="form-sub">Connect directly on social media, messaging apps, or pay via InstaPay.</p>
+          <h2 data-i18n="ch_heading">Direct Channels &amp; Payment</h2>
+          <p class="form-sub" data-i18n="ch_sub">Connect directly on social media, messaging apps, or pay via InstaPay.</p>
 
           <div class="channel-list">
 
@@ -105,10 +108,10 @@
                 </svg>
               </div>
               <div class="channel-info">
-                <span class="channel-label">Email Support</span>
+                <span class="channel-label" data-i18n="ch_email">Email Support</span>
                 <strong>webdatahosting@mail.ru</strong>
               </div>
-              <span class="channel-action">Email &rarr;</span>
+              <span class="channel-action" data-i18n="act_email">Email &rarr;</span>
             </a>
 
             <!-- Channel 2: WhatsApp -->
@@ -119,13 +122,13 @@
                 </svg>
               </div>
               <div class="channel-info">
-                <span class="channel-label">WhatsApp</span>
+                <span class="channel-label" data-i18n="ch_wa">WhatsApp</span>
                 <strong>@webdatahosting</strong>
               </div>
-              <span class="channel-action">Chat &rarr;</span>
+              <span class="channel-action" data-i18n="act_chat">Chat &rarr;</span>
             </a>
 
-            <!-- Channel 3: InstaPay (with Copy Handle Button) -->
+            <!-- Channel 3: InstaPay -->
             <div class="channel-card instapay-card">
               <div class="channel-icon instapay">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -134,10 +137,10 @@
                 </svg>
               </div>
               <div class="channel-info">
-                <span class="channel-label">InstaPay Instant Transfer</span>
+                <span class="channel-label" data-i18n="ch_instapay">InstaPay Instant Transfer</span>
                 <strong id="instapay-handle">@webdatahosting</strong>
               </div>
-              <button type="button" class="btn btn-sm btn-outline copy-btn" data-copy="@webdatahosting">Copy Handle</button>
+              <button type="button" class="btn btn-sm btn-outline copy-btn" data-copy="@webdatahosting" data-i18n="btn_copy">Copy Handle</button>
             </div>
 
             <!-- Channel 4: VK -->
@@ -148,10 +151,10 @@
                 </svg>
               </div>
               <div class="channel-info">
-                <span class="channel-label">VKontakte (VK)</span>
+                <span class="channel-label" data-i18n="ch_vk">VKontakte (VK)</span>
                 <strong>vk.com/webdatahosting (@webdatahosting)</strong>
               </div>
-              <span class="channel-action">Visit &rarr;</span>
+              <span class="channel-action" data-i18n="act_visit">Visit &rarr;</span>
             </a>
 
             <!-- Channel 5: Instagram -->
@@ -164,10 +167,10 @@
                 </svg>
               </div>
               <div class="channel-info">
-                <span class="channel-label">Instagram</span>
+                <span class="channel-label" data-i18n="ch_ig">Instagram</span>
                 <strong>@webdatahosting</strong>
               </div>
-              <span class="channel-action">Follow &rarr;</span>
+              <span class="channel-action" data-i18n="act_follow">Follow &rarr;</span>
             </a>
 
           </div>
@@ -179,9 +182,9 @@
     <section class="section section-light map-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Our Location</span>
-          <h2>Maadi, Cairo, Egypt</h2>
-          <p>Serving local businesses in Cairo and clients worldwide.</p>
+          <span class="section-eyebrow" data-i18n="map_eyebrow">Our Location</span>
+          <h2 data-i18n="map_title">Maadi, Cairo, Egypt</h2>
+          <p data-i18n="map_sub">Serving local businesses in Cairo and clients worldwide.</p>
         </div>
 
         <div class="map-wrapper">
@@ -194,32 +197,3 @@
             allowfullscreen=""
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- === FOOTER === -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="brand-logo">
-          <span>Web Data <strong>Hosting</strong></span>
-        </a>
-        <p>Reliable cloud hosting and modern custom web design based in Maadi, Cairo, Egypt.</p>
-      </div>
-
-      <div class="footer-links">
-        <h4>Navigation</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="templates.html">Templates &amp; Themes</a></li>
-          <li><a href="contact.html">Contact Us</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-links">
-        <h4>Connect</h4>
-        <ul>
-          <li><a href="mailto:webdatahosting@mail.ru">webdatahosting@mail.ru</a></li>
