@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Theme Preview: MedCare Clinic &amp; Wellness | Web Data Hosting</title>
+  <style>
+    :root {
+      --bg: #f0fdfa;
+      --surface: #ffffff;
+      --teal: #0d9488;
+      --teal-dark: #115e59;
+      --ink: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+
+    .preview-bar {
+      position: sticky; top: 0; z-index: 50;
+      background: #2563eb; color: #fff;
+      padding: 0.65rem 1.25rem;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+    .preview-bar a { color: #fff; text-decoration: none; font-weight: 600; }
+    .bar-cta { background: #fff; color: #0f172a !important; padding: 0.4rem 0.9rem; border-radius: 6px; }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 1.35rem 0; }
+    .logo { font-weight: 800; font-size: 1.3rem; color: var(--teal-dark); }
+    .appt-btn { background: var(--teal); color: #fff; padding: 0.55rem 1.15rem; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid #ccfbf1;
+      border-radius: 16px;
+      padding: 3.5rem 2.5rem;
+      margin: 1rem 0 2.5rem;
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; align-items: center;
+    }
+    .hero h1 { font-size: clamp(1.9rem, 3.5vw, 2.8rem); line-height: 1.18; margin-bottom: 1rem; color: var(--teal-dark); }
+    .hero p { color: var(--muted); margin-bottom: 1.5rem; }
+    .hours-box { background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 12px; padding: 1.5rem; }
+    .hours-box h3 { color: var(--teal-dark); margin-bottom: 0.75rem; font-size: 1.05rem; }
+    .hours-row { display: flex; justify-content: space-between; font-size: 0.9rem; padding: 0.4rem 0; border-bottom: 1px solid #ccfbf1; }
+
+    .depts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; padding-bottom: 5rem; }
+    .dept-card { background: var(--surface); border: 1px solid #ccfbf1; border-radius: 12px; padding: 1.5rem; }
+    .dept-card h3 { color: var(--teal-dark); margin-bottom: 0.4rem; }
+    .dept-card p { color: var(--muted); font-size: 0.92rem; }
+
+    @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <div class="preview-bar">
+    <a href="templates.html">&larr; Back to All Templates</a>
+    <span>Theme Preview: <strong>MedCare Clinic &amp; Wellness</strong></span>
+    <a href="contact.html?template=MedCare+Clinic" class="bar-cta">Order This Website</a>
+  </div>
+
+  <div class="wrap">
+    <header class="nav">
+      <div class="logo">MedCare+ Clinic</div>
+      <a href="contact.html?template=MedCare+Clinic" class="appt-btn">Book Appointment</a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Compassionate Healthcare &amp; Modern Diagnostics.</h1>
+        <p>Sample clinic and medical center theme featuring specialist profiles, department guides, and patient booking forms.</p>
+        <a href="contact.html?template=MedCare+Clinic" class="appt-btn">Use This Clinic Theme</a>
+      </div>
+      <div class="hours-box">
+        <h3>Clinic Hours</h3>
+        <div class="hours-row"><span>Sat – Thu</span><strong>9:00 AM – 10:00 PM</strong></div>
+        <div class="hours-row"><span>Friday</span><strong>2:00 PM – 9:00 PM</strong></div>
+        <div class="hours-row" style="border:none;"><span>Location</span><strong>Maadi, Cairo</strong></div>
+      </div>
+    </section>
+
+    <section class="depts">
+      <div class="dept-card">
+        <h3>Dental &amp; Orthodontics</h3>
+        <p>Digital smile design, painless implants, and routine family dental care.</p>
+      </div>
+      <div class="dept-card">
+        <h3>Dermatology &amp; Laser</h3>
+        <p>Clinical skincare treatments led by board-certified dermatologists.</p>
+      </div>
+      <div class="dept-card">
+        <h3>Cardiology &amp; Checkups</h3>
+        <p>Comprehensive heart health screenings and preventive diagnostics.</p>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
