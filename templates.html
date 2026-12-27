@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,18 +22,21 @@
         <span>Web Data <strong>Hosting</strong></span>
       </a>
 
-      <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="header-controls">
+        <button type="button" id="lang-toggle" class="control-pill" aria-label="Switch language">العربية</button>
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
 
       <nav class="main-nav">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="templates.html" class="active">Templates</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="contact.html" class="btn btn-sm btn-primary">Get Started</a></li>
+          <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+          <li><a href="templates.html" class="active" data-i18n="nav_templates">Templates</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+          <li><a href="contact.html" class="btn btn-sm btn-primary" data-i18n="nav_cta">Get Started</a></li>
         </ul>
       </nav>
     </div>
@@ -43,9 +46,9 @@
     <!-- === PAGE HEADER === -->
     <section class="page-hero">
       <div class="container">
-        <span class="badge-pill">Ready-to-Launch Designs</span>
-        <h1>Website Templates &amp; Themes</h1>
-        <p>Select any design below. We customize the colors, text, and images to match your brand and deploy it on our fast hosting.</p>
+        <span class="badge-pill" data-i18n="tpl_badge">Ready-to-Launch Designs</span>
+        <h1 data-i18n="tpl_title">Website Templates &amp; Themes</h1>
+        <p data-i18n="tpl_sub">Select any design below. We customize the colors, text, and images to match your brand and deploy it on our fast hosting.</p>
       </div>
     </section>
 
@@ -55,17 +58,17 @@
 
         <!-- Category Filter Buttons -->
         <div class="filter-bar" role="group" aria-label="Filter templates by category">
-          <button class="filter-btn active" data-filter="all">All Themes</button>
-          <button class="filter-btn" data-filter="business">Business</button>
-          <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
-          <button class="filter-btn" data-filter="portfolio">Portfolio</button>
-          <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Themes</button>
+          <button class="filter-btn" data-filter="business" data-i18n="filter_business">Business</button>
+          <button class="filter-btn" data-filter="ecommerce" data-i18n="filter_ecommerce">E-Commerce</button>
+          <button class="filter-btn" data-filter="portfolio" data-i18n="filter_portfolio">Portfolio</button>
+          <button class="filter-btn" data-filter="hospitality" data-i18n="filter_hospitality">Hospitality</button>
         </div>
 
         <!-- Templates Grid -->
         <div class="grid-3 templates-grid">
 
-          <!-- TEMPLATE 1: Corporate Tech (Business) -->
+          <!-- TEMPLATE 1: Corporate Tech -->
           <article class="card template-card" data-category="business">
             <div class="template-preview theme-corporate">
               <div class="mock-browser-bar"><span></span><span></span><span></span></div>
@@ -88,26 +91,19 @@
             </div>
             <div class="template-info">
               <div class="template-meta">
-                <span class="theme-tag">Business</span>
-                <span class="theme-style">Dark Navy &amp; Cyan</span>
+                <span class="theme-tag" data-i18n="filter_business">Business</span>
+                <span class="theme-style" data-i18n="tpl1_style">Dark Navy &amp; Cyan</span>
               </div>
-              <h3>Apex Corporate Tech</h3>
-              <p>Sharp B2B SaaS and consulting theme featuring service grids, KPI counters, and lead capture sections.</p>
+              <h3 data-i18n="tpl1_title">Apex Corporate Tech</h3>
+              <p data-i18n="tpl1_desc">Sharp B2B SaaS and consulting theme featuring service grids, KPI counters, and lead capture sections.</p>
               <div class="template-actions">
-                <button class="btn btn-outline btn-sm preview-trigger"
-                  data-title="Apex Corporate Tech"
-                  data-category="Business / SaaS"
-                  data-palette="#0F172A, #06B6D4, #F8FAFC"
-                  data-desc="A bold enterprise layout engineered for IT agencies, software firms, and financial consultants. Includes animated metric counters, client logo bar, and interactive pricing tables."
-                  data-theme-class="theme-corporate">
-                  Live Preview
-                </button>
-                <a href="contact.html?template=Apex+Corporate+Tech" class="btn btn-primary btn-sm">Request Theme</a>
+                <a href="preview-corporate.html" class="btn btn-outline btn-sm" data-i18n="btn_live_demo">Full Demo</a>
+                <a href="contact.html?template=Apex+Corporate+Tech" class="btn btn-primary btn-sm" data-i18n="btn_request_theme">Request Theme</a>
               </div>
             </div>
           </article>
 
-          <!-- TEMPLATE 2: Minimalist Studio (Portfolio) -->
+          <!-- TEMPLATE 2: Minimalist Studio -->
           <article class="card template-card" data-category="portfolio">
             <div class="template-preview theme-minimal">
               <div class="mock-browser-bar"><span></span><span></span><span></span></div>
@@ -127,21 +123,21 @@
             </div>
             <div class="template-info">
               <div class="template-meta">
-                <span class="theme-tag">Portfolio</span>
-                <span class="theme-style">Editorial Monochrome</span>
+                <span class="theme-tag" data-i18n="filter_portfolio">Portfolio</span>
+                <span class="theme-style" data-i18n="tpl2_style">Editorial Monochrome</span>
               </div>
-              <h3>Atelier Minimal Portfolio</h3>
-              <p>Gallery-focused layout with generous whitespace for architects, photographers, and creative studios.</p>
+              <h3 data-i18n="tpl2_title">Atelier Minimal Portfolio</h3>
+              <p data-i18n="tpl2_desc">Gallery-focused layout with generous whitespace for architects, photographers, and creative studios.</p>
               <div class="template-actions">
                 <button class="btn btn-outline btn-sm preview-trigger"
+                  data-i18n="btn_preview"
                   data-title="Atelier Minimal Portfolio"
                   data-category="Portfolio / Creative"
                   data-palette="#18181B, #71717A, #FFFFFF"
-                  data-desc="Clean Swiss-inspired typography paired with a responsive masonry showcase. Designed to let high-resolution visual work stand out without clutter."
-                  data-theme-class="theme-minimal">
-                  Live Preview
+                  data-desc="Clean Swiss-inspired typography paired with a responsive masonry showcase. Designed to let high-resolution visual work stand out without clutter.">
+                  Quick View
                 </button>
-                <a href="contact.html?template=Atelier+Minimal+Portfolio" class="btn btn-primary btn-sm">Request Theme</a>
+                <a href="contact.html?template=Atelier+Minimal+Portfolio" class="btn btn-primary btn-sm" data-i18n="btn_request_theme">Request Theme</a>
               </div>
             </div>
           </article>
@@ -165,26 +161,26 @@
             </div>
             <div class="template-info">
               <div class="template-meta">
-                <span class="theme-tag">E-Commerce</span>
-                <span class="theme-style">Warm Sand &amp; Coral</span>
+                <span class="theme-tag" data-i18n="filter_ecommerce">E-Commerce</span>
+                <span class="theme-style" data-i18n="tpl3_style">Warm Sand &amp; Coral</span>
               </div>
-              <h3>Verve Online Store</h3>
-              <p>High-conversion storefront with product category filters, quick-view drawers, and streamlined checkout.</p>
+              <h3 data-i18n="tpl3_title">Verve Online Store</h3>
+              <p data-i18n="tpl3_desc">High-conversion storefront with product category filters, quick-view drawers, and streamlined checkout.</p>
               <div class="template-actions">
                 <button class="btn btn-outline btn-sm preview-trigger"
+                  data-i18n="btn_preview"
                   data-title="Verve Online Store"
                   data-category="E-Commerce / Retail"
                   data-palette="#FFFBEB, #F97316, #1E293B"
-                  data-desc="Complete online retail theme supporting product variants, flash sale banners, customer reviews, and mobile-friendly slide-out shopping cart."
-                  data-theme-class="theme-ecommerce">
-                  Live Preview
+                  data-desc="Complete online retail theme supporting product variants, flash sale banners, customer reviews, and mobile-friendly slide-out shopping cart.">
+                  Quick View
                 </button>
-                <a href="contact.html?template=Verve+Online+Store" class="btn btn-primary btn-sm">Request Theme</a>
+                <a href="contact.html?template=Verve+Online+Store" class="btn btn-primary btn-sm" data-i18n="btn_request_theme">Request Theme</a>
               </div>
             </div>
           </article>
 
-          <!-- TEMPLATE 4: Cozy Cafe & Restaurant (Hospitality) -->
+          <!-- TEMPLATE 4: Cozy Cafe & Restaurant -->
           <article class="card template-card" data-category="hospitality">
             <div class="template-preview theme-hospitality">
               <div class="mock-browser-bar"><span></span><span></span><span></span></div>
@@ -196,13 +192,3 @@
                 </div>
                 <div class="mock-menu-list">
                   <div class="mock-menu-item"></div>
-                  <div class="mock-menu-item"></div>
-                  <div class="mock-menu-item"></div>
-                </div>
-              </div>
-            </div>
-            <div class="template-info">
-              <div class="template-meta">
-                <span class="theme-tag">Hospitality</span>
-                <span class="theme-style">Espresso &amp; Gold</span>
-              </div>
