@@ -50,11 +50,6 @@ function initSiteConfig() {
   document.querySelectorAll('[data-copy-config="instapay"]').forEach((btn) => {
     btn.dataset.copy = SITE_CONFIG.instapayHandle;
   });
-
-  const mapFrame = document.querySelector('[data-map="location"]');
-  if (mapFrame && SITE_CONFIG.googleMapEmbedUrl) {
-    mapFrame.src = SITE_CONFIG.googleMapEmbedUrl;
-  }
 }
 
 /* === 2. MOBILE NAVIGATION TOGGLE === */
