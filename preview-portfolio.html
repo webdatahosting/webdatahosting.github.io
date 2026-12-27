@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Theme Preview: Atelier Minimal Portfolio | Web Data Hosting</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --ink: #18181b;
+      --muted: #71717a;
+      --border: #e4e4e7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+
+    .preview-bar {
+      position: sticky; top: 0; z-index: 50;
+      background: #2563eb; color: #fff;
+      padding: 0.65rem 1.25rem;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+    .preview-bar a { color: #fff; text-decoration: none; font-weight: 600; }
+    .bar-cta { background: #fff; color: #0f172a !important; padding: 0.4rem 0.9rem; border-radius: 6px; }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 2rem 0; border-bottom: 1px solid var(--border); }
+    .logo { font-weight: 800; letter-spacing: 0.14em; font-size: 1rem; text-transform: uppercase; }
+    .nav-links { display: flex; gap: 1.75rem; font-size: 0.9rem; color: var(--muted); }
+
+    .hero { padding: 5rem 0 4rem; max-width: 680px; }
+    .hero h1 { font-size: clamp(2.1rem, 4.5vw, 3.4rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.12; margin-bottom: 1.25rem; }
+    .hero p { color: var(--muted); font-size: 1.1rem; }
+
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; padding-bottom: 5rem; }
+    .work-card { display: flex; flex-direction: column; gap: 0.75rem; }
+    .work-frame { aspect-ratio: 4 / 3; border-radius: 6px; display: flex; align-items: flex-end; padding: 1.25rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+    .f1 { background: linear-gradient(135deg, #d4d4d8, #a1a1aa); color: #18181b; }
+    .f2 { background: linear-gradient(135deg, #27272a, #52525b); color: #f4f4f5; }
+    .f3 { background: linear-gradient(135deg, #e4e4e7, #cbd5e1); color: #18181b; }
+    .f4 { background: linear-gradient(135deg, #3f3f46, #18181b); color: #fafafa; }
+    .work-card h3 { font-size: 1.1rem; }
+    .work-card span { color: var(--muted); font-size: 0.9rem; }
+
+    @media (max-width: 700px) { .gallery { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <div class="preview-bar">
+    <a href="templates.html">&larr; Back to All Templates</a>
+    <span>Theme Preview: <strong>Atelier Minimal Portfolio</strong></span>
+    <a href="contact.html?template=Atelier+Minimal+Portfolio" class="bar-cta">Order This Website</a>
+  </div>
+
+  <div class="wrap">
+    <header class="nav">
+      <div class="logo">Atelier Noura</div>
+      <div class="nav-links">
+        <span>Selected Work</span>
+        <span>Studio</span>
+        <span>Contact</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Architecture &amp; Spatial Design Studio Based in Cairo.</h1>
+      <p>Clean editorial typography and generous whitespace designed to showcase photography, architecture, and creative direction without distraction.</p>
+    </section>
+
+    <section class="gallery">
+      <article class="work-card">
+        <div class="work-frame f1">01 — Residential Villa</div>
+        <h3>Zamalek Courtyard Residence</h3>
+        <span>Interior Architecture &bull; 2026</span>
+      </article>
+      <article class="work-card">
+        <div class="work-frame f2">02 — Brand Identity</div>
+        <h3>Kemet Roasters Flagship</h3>
+        <span>Retail Space &amp; Visual System &bull; 2026</span>
+      </article>
+      <article class="work-card">
+        <div class="work-frame f3">03 — Editorial Photography</div>
+        <h3>Red Sea Light Series</h3>
+        <span>Art Direction &bull; 2025</span>
+      </article>
+      <article class="work-card">
+        <div class="work-frame f4">04 — Cultural Pavilion</div>
+        <h3>Maadi Contemporary Gallery</h3>
+        <span>Exhibition Design &bull; 2025</span>
+      </article>
+    </section>
+  </div>
+
+</body>
+</html>
