@@ -19,7 +19,7 @@ function initSiteConfig() {
   if (typeof SITE_CONFIG === "undefined") return;
 
   const fullEmail = `${SITE_CONFIG.emailUser}@${SITE_CONFIG.emailDomain}`;
-  const whatsappUrl = `https://wa.me{SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(SITE_CONFIG.whatsappDefaultMsg)}`;
+  const whatsappUrl = "https://wa.me" + SITE_CONFIG.whatsappNumber + "?text=" + encodeURIComponent(SITE_CONFIG.whatsappDefaultMsg);
 
   const linkMap = {
     email: { href: `mailto:${fullEmail}`, text: fullEmail, external: false },
