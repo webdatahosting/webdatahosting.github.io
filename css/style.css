@@ -1048,3 +1048,70 @@ gap: 1rem;
 grid-template-columns: 1fr;
 }
 }
+/* ==========================================================================
+   13. LANGUAGE (RTL/LTR) & CURRENCY TOGGLE STYLES
+   ========================================================================== */
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.control-pill {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.control-pill:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.currency-switch {
+  display: inline-flex;
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.25rem;
+  margin-top: 1.25rem;
+}
+
+.currency-btn {
+  background: transparent;
+  border: none;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.currency-btn.active {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+/* RTL Adjustments when Arabic is active */
+html[dir="rtl"] .feature-list li {
+  padding-left: 0;
+  padding-right: 1.5rem;
+}
+
+html[dir="rtl"] .feature-list li::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .channel-card:hover {
+  transform: translateX(-3px);
+}
+
