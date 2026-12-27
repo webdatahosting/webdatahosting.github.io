@@ -1,17 +1,16 @@
 /* ==========================================================================
    WEB DATA HOSTING — CENTRAL SITE CONFIGURATION
    Edit your links, contact handles, phone number, and map URL here once.
-   Changes automatically update across index.html, templates.html, and contact.html.
    ========================================================================== */
 
 const SITE_CONFIG = {
   companyName: "Web Data Hosting",
 
-  // Email Settings (assembled safely to reduce spam-bot scraping)
+  // Email Settings
   emailUser: "webdatahosting",
   emailDomain: "mail.ru",
 
-  // WhatsApp Settings (Use international format without '+' or spaces, e.g., 2010XXXXXXXX)
+  // WhatsApp Settings (International format without '+' or spaces, e.g., 2010XXXXXXXX)
   whatsappNumber: "201000000000",
   whatsappDefaultMsg: "Hello Web Data Hosting, I would like to inquire about your web design & hosting services.",
 
@@ -24,6 +23,6 @@ const SITE_CONFIG = {
 
   instapayHandle: "@webdatahosting",
 
-  // Google Maps Embed URL (Maadi, Cairo, Egypt)
+  // Exact Google Maps Embed URL (Maadi, Cairo, Egypt)
   googleMapEmbedUrl: "https://google.com"
 };
