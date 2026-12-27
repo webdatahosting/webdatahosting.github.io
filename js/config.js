@@ -16,7 +16,7 @@ const SITE_CONFIG = {
 
   // Social & Payment Handles
   vkUrl: "https://vk.com",
-  vkHandle: "@webdatahosting",
+  vkHandle: "@wdatahosting",
 
   instagramUrl: "https://instagram.com",
   instagramHandle: "@webdatahosting",
