@@ -24,5 +24,5 @@ const SITE_CONFIG = {
   instapayHandle: "@webdatahosting",
 
   // Exact Google Maps Embed URL (Maadi, Cairo, Egypt)
-  googleMapEmbedUrl: "https://google.com"
+  googleMapEmbedUrl: "www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.504988957152!2d31.2643592!3d29.964914000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1458386723a0c573%3A0x8f2aeed626d7a6d8!2sGreens247!5e0!3m2!1sen!2seg!4v1798389336407!5m2!1sen!2seg"
 };
